@@ -37,35 +37,19 @@ export default function ServiciosPage() {
           sizes="100vw"
         />
 
-        {/* Editorial left gradient scrim so photo shines cleanly on the right */}
+        {/* Smooth multi-stop editorial scrim + soft ambient green glow */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(98deg,rgba(18,28,24,0.93)_0%,rgba(24,37,32,0.82)_38%,rgba(24,37,32,0.42)_65%,rgba(24,37,32,0.16)_100%)]"
+          className="absolute inset-0 bg-[linear-gradient(94deg,rgba(18,28,24,0.92)_0%,rgba(20,30,26,0.82)_24%,rgba(22,32,28,0.62)_42%,rgba(22,32,28,0.34)_60%,rgba(22,32,28,0.14)_78%,rgba(22,32,28,0.04)_100%)]"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#121c18]/75 via-transparent to-[#121c18]/25 md:hidden"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_55%_75%_at_4%_102%,rgba(110,168,21,0.32)_0%,rgba(110,168,21,0.12)_38%,transparent_72%)]"
         />
-
-        {/* Signature sweeping green curved wave at bottom-left */}
-        <svg
+        <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-1 -left-1 z-10 h-[150px] w-[220px] sm:h-[185px] sm:w-[270px]"
-          viewBox="0 0 340 240"
-          fill="none"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M0 40C72 115 145 182 285 240H0V40Z"
-            fill="#6EA815"
-            fillOpacity="0.82"
-          />
-          <path
-            d="M0 105C58 158 128 205 220 240H0V105Z"
-            fill="#4F7D0B"
-            fillOpacity="0.68"
-          />
-        </svg>
+          className="absolute inset-0 bg-gradient-to-t from-[#121c18]/70 via-transparent to-[#121c18]/20 md:hidden"
+        />
 
         <div className="relative z-20 mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           <nav aria-label="Ruta de navegación" className="text-xs font-medium text-[#d2deca]">
