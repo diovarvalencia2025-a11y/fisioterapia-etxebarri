@@ -35,33 +35,27 @@ export default function HomePage() {
   return (
     <div className="bg-white">
       {/* ================================================================= */}
-      {/* HERO — Seamless pop-out head with buttery-smooth ambient fade     */}
+      {/* HERO — Pop-out head + luminous airy clinic backdrop + green wave  */}
       {/* ================================================================= */}
-      <section className="relative flex min-h-[430px] items-center bg-[#18221e] lg:h-[430px]">
+      <section className="relative flex min-h-[430px] items-center bg-[#32403a] lg:h-[430px]">
         {/* Crisp 3px green accent bar sitting directly behind her head with zero gap above photo */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 -top-[3px] z-20 h-[3px] bg-[#6ea815]"
         />
 
-        {/* Clipped smooth background layer (zero hard edges or green blobs) */}
+        {/* Clipped background layer — real clinic light continues seamlessly edge-to-edge behind text */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          {/* Base calm clinical slate-forest surface (matches feathered photo overlay seamlessly at every width) */}
-          <div
+          {/* Luminous softly blurred clinic backdrop across the whole hero (prevents flat dark patch on left) */}
+          <Image
+            src={SITE_INFO.assets.salaClinica}
+            alt=""
+            fill
+            priority
+            unoptimized
+            className="scale-105 object-cover object-left opacity-70 blur-[3px]"
+            sizes="100vw"
             aria-hidden="true"
-            className="absolute inset-0 bg-[#1a2621]"
-          />
-
-          {/* Subtle organic brand-green atmospheric glow (replaces hard corner wedge) */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-[radial-gradient(ellipse_55%_75%_at_4%_102%,rgba(110,168,21,0.34)_0%,rgba(110,168,21,0.14)_36%,rgba(110,168,21,0)_72%)]"
-          />
-
-          {/* Soft upper ambient wash so the left field feels airy and dimensional */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-[radial-gradient(ellipse_48%_60%_at_28%_18%,rgba(220,235,210,0.06)_0%,transparent_70%)]"
           />
 
           {/* Mobile/tablet full-bleed hero image (no header overlap below lg) */}
@@ -75,18 +69,38 @@ export default function HomePage() {
             sizes="100vw"
           />
 
-          {/* Mobile multi-stop scrim */}
+          {/* Single continuous translucent veil across full width (zero fighting layers, zero vertical step) */}
           <div
             aria-hidden="true"
-            className="absolute inset-0 z-10 bg-[linear-gradient(96deg,rgba(18,28,24,0.92)_0%,rgba(20,30,26,0.72)_38%,rgba(20,30,26,0.28)_66%,rgba(20,30,26,0.06)_100%)] lg:hidden"
+            className="absolute inset-0 z-10 bg-[linear-gradient(90deg,rgba(20,30,25,0.82)_0%,rgba(22,33,28,0.68)_26%,rgba(24,36,30,0.46)_48%,rgba(24,36,30,0.18)_68%,rgba(24,36,30,0.00)_84%)]"
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 z-10 bg-gradient-to-t from-[#121c18]/85 via-[#121c18]/28 to-[#121c18]/18 md:hidden"
+            className="absolute inset-0 z-10 bg-gradient-to-t from-[#121c18]/78 via-[#121c18]/22 to-[#121c18]/12 md:hidden"
           />
+
+          {/* Restored signature sweeping green curved triangle at bottom-left */}
+          <svg
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-1 -left-1 z-20 h-[165px] w-[235px] sm:h-[205px] sm:w-[295px]"
+            viewBox="0 0 340 240"
+            fill="none"
+            preserveAspectRatio="none"
+          >
+            <path
+              d="M0 40C72 115 145 182 285 240H0V40Z"
+              fill="#6EA815"
+              fillOpacity="0.88"
+            />
+            <path
+              d="M0 105C58 158 128 205 220 240H0V105Z"
+              fill="#4F7D0B"
+              fillOpacity="0.72"
+            />
+          </svg>
         </div>
 
-        {/* Desktop pop-out physiotherapist photo pinned flush right (seamless feathered left edge) */}
+        {/* Desktop pop-out physiotherapist photo pinned flush right, masked softly into transparent left */}
         <div className="pointer-events-none absolute right-0 bottom-0 -top-[88.5px] z-30 hidden lg:block">
           <Image
             src={SITE_INFO.assets.heroPopout}
@@ -95,12 +109,13 @@ export default function HomePage() {
             height={738}
             priority
             unoptimized
+            style={{
+              WebkitMaskImage:
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.18) 8%, rgba(0,0,0,0.65) 18%, black 30%, black 100%)",
+              maskImage:
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.18) 8%, rgba(0,0,0,0.65) 18%, black 30%, black 100%)",
+            }}
             className="block h-full w-auto max-w-none select-none"
-          />
-          {/* Ultra-smooth feathered transition right over the left edge of the photo so there is zero hard seam */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-y-[88.5px] left-0 w-[44%] bg-[linear-gradient(90deg,#1a2621_0%,rgba(26,38,33,0.94)_14%,rgba(26,38,33,0.72)_34%,rgba(26,38,33,0.42)_56%,rgba(26,38,33,0.16)_78%,rgba(26,38,33,0)_100%)]"
           />
         </div>
 

@@ -37,19 +37,35 @@ export default function ServiciosPage() {
           sizes="100vw"
         />
 
-        {/* Smooth multi-stop editorial scrim + soft ambient green glow */}
+        {/* Airy translucent scrim so the clinic room shines clearly across the whole hero */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(94deg,rgba(18,28,24,0.92)_0%,rgba(20,30,26,0.82)_24%,rgba(22,32,28,0.62)_42%,rgba(22,32,28,0.34)_60%,rgba(22,32,28,0.14)_78%,rgba(22,32,28,0.04)_100%)]"
+          className="absolute inset-0 bg-[linear-gradient(94deg,rgba(20,30,25,0.78)_0%,rgba(22,33,28,0.62)_30%,rgba(24,36,30,0.34)_56%,rgba(24,36,30,0.10)_78%,rgba(24,36,30,0)_100%)]"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[radial-gradient(ellipse_55%_75%_at_4%_102%,rgba(110,168,21,0.32)_0%,rgba(110,168,21,0.12)_38%,transparent_72%)]"
+          className="absolute inset-0 bg-gradient-to-t from-[#121c18]/65 via-transparent to-[#121c18]/18 md:hidden"
         />
-        <div
+
+        {/* Restored signature green curved triangle at bottom-left */}
+        <svg
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#121c18]/70 via-transparent to-[#121c18]/20 md:hidden"
-        />
+          className="pointer-events-none absolute -bottom-1 -left-1 z-10 h-[140px] w-[210px] sm:h-[175px] sm:w-[260px]"
+          viewBox="0 0 340 240"
+          fill="none"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0 40C72 115 145 182 285 240H0V40Z"
+            fill="#6EA815"
+            fillOpacity="0.85"
+          />
+          <path
+            d="M0 105C58 158 128 205 220 240H0V105Z"
+            fill="#4F7D0B"
+            fillOpacity="0.70"
+          />
+        </svg>
 
         <div className="relative z-20 mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           <nav aria-label="Ruta de navegación" className="text-xs font-medium text-[#d2deca]">
