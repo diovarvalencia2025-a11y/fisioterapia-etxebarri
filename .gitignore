@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local notes & raw scrapes (keep private)
+docs/
+ABRIR-WEB.bat
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
