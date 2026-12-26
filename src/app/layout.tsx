@@ -18,12 +18,42 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://diovarvalencia2025-a11y.github.io"),
   title: {
-    default: "Fisioterapia y Rehabilitación Etxebarri | Desde 2007",
-    template: "%s | Fisioterapia y Rehabilitación Etxebarri",
+    default: "Fisioterapia y Rehabilitación en Etxebarri",
+    template: "%s | Fisioterapia Etxebarri",
   },
   description:
-    "Centro de Fisioterapia y Rehabilitación Etxebarri. Más de 18 años de experiencia en traumatología, fisioterapia deportiva, masaje terapéutico, ondas de choque y magnetoterapia en Calle Antonio Epalza, 9, Etxebarri.",
+    "Clínica desde 2007 en Antonio Epalza 9, Etxebarri. Deportiva, masaje y ondas de choque. 944 494 029.",
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    siteName: "Fisioterapia y Rehabilitación Etxebarri",
+    url: "https://diovarvalencia2025-a11y.github.io/fisioterapia-etxebarri/",
+    title: "Fisioterapia y Rehabilitación en Etxebarri",
+    description:
+      "Clínica desde 2007 en Antonio Epalza 9, Etxebarri. Deportiva, masaje y ondas de choque. 944 494 029.",
+    images: [
+      {
+        url: "https://diovarvalencia2025-a11y.github.io/fisioterapia-etxebarri/og-image.jpg",
+        secureUrl:
+          "https://diovarvalencia2025-a11y.github.io/fisioterapia-etxebarri/og-image.jpg",
+        type: "image/jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Fisioterapia y Rehabilitación Etxebarri desde 2007",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Fisioterapia y Rehabilitación en Etxebarri",
+    description:
+      "Clínica desde 2007 en Antonio Epalza 9, Etxebarri. Deportiva, masaje y ondas de choque. 944 494 029.",
+    images: [
+      "https://diovarvalencia2025-a11y.github.io/fisioterapia-etxebarri/og-image.jpg",
+    ],
+  },
 };
 
 export default function RootLayout({
